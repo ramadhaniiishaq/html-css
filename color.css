@@ -1,0 +1,43 @@
+body{
+    background-image: url(images/pemandangan\ 2.jpg);
+}
+
+.nav-orange{
+    background-color: orange;
+}
+.nav-pink{
+    background-color: pink;
+}
+.text-kuning{
+    color: yellow;
+}
+.text-biru{
+    color: blue;
+}
+.btn-succes{
+    background-color: chartreuse;
+    outline: 20px;
+    outline-color: white;
+}
+.putih{
+    color: white;
+}
+
+
+footer{
+    position:relative;
+    bottom: 0;
+    width: 100%;
+    height: 10%;
+    padding-bottom: 3px;
+    padding: 3px;
+    background-color:rgb(255, 255, 255);
+    box-sizing: border-box;
+    background-size: 50%;
+    
+}
+p{
+    size: 150px;
+    background-color: white;
+}
+
